@@ -52,4 +52,4 @@ symfony serve
 
 ---
 
-👤 **Mathis Semery**, étudiant BTS SIO SLAM
+👤 **Mathis Semery**, Bachelor Architecture Logicielle à l'ESGI
